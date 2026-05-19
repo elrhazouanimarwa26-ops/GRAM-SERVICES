@@ -1,0 +1,439 @@
+{
+  "home": {
+    "hero": {
+      "title": "GRAM SERVICES",
+      "subtitle": "Votre partenaire de confiance en visas, traduction multilingue et démarches administratives à Casablanca.",
+      "highlights": [
+        "Rapidité et suivi personnalisé",
+        "Expertise multilingue",
+        "Assistance complète pour toutes démarches"
+      ],
+      "contact": "Contactez-nous",
+      "services": "Nos services",
+      "services1": "Voir plus"
+    },
+
+    "why": {
+      "kicker": "Pourquoi nous",
+      "title": "Pourquoi choisir GRAM SERVICES ?",
+      "sub": "Un accompagnement clair, rapide, et orienté résultat — sans stress.",
+      "note": "Nous ne garantissons pas l’obtention d’un visa : la décision appartient au consulat. Notre mission est de renforcer votre dossier et d’assurer un suivi rigoureux.",
+      "cards": [
+        {
+          "icon": "🧭",
+          "title": "Conseil clair dès le départ",
+          "desc": "On analyse votre situation et on vous donne une liste précise des pièces à préparer."
+        },
+        {
+          "icon": "🗂️",
+          "title": "Dossier solide & vérifié",
+          "desc": "Vérification minutieuse des documents pour réduire les erreurs."
+        },
+        {
+          "icon": "🌍",
+          "title": "Traduction certifiée",
+          "desc": "Traductions prêtes pour administrations et consulats."
+        },
+        {
+          "icon": "📍",
+          "title": "Agence à Casablanca",
+          "desc": "Service de proximité avec suivi WhatsApp."
+        }
+      ]
+    },
+
+    "services": {
+      "kicker": "Nos services",
+      "title": "Des services complets",
+      "sub": "Tout ce qu’il faut pour gagner du temps et éviter les erreurs.",
+      "cards": [
+        {
+          "title": "Assistance Visa",
+          "desc": "Tourisme, études, affaires, long séjour.",
+          "sub": [
+            "Checklist personnalisée",
+            "Préparation du dossier",
+            "Aide aux rendez-vous"
+          ]
+        },
+        {
+          "title": "Traduction multilingue",
+          "desc": "Traduction certifiée de documents officiels.",
+          "sub": [
+            "Documents administratifs",
+            "Contrats et certificats",
+            "Traduction assermentée"
+          ]
+        },
+        {
+          "title": "Démarches administratives",
+          "desc": "Légalisation, apostille et assurance et accompagnement.",
+          "sub": [
+            "Apostille / légalisation",
+            "Assurance voyage",
+            "Accompagnement sur-mesure"
+          ]
+        }
+      
+      ]
+    },
+
+    "testimonials": {
+      "kicker": "Avis",
+      "title": "Ce que disent nos clients",
+      "sub": "Qualité, clarté et suivi.",
+      "cards": [
+        {
+          "name": "Karim B.",
+          "role": "Visa Touristique",
+          "text": "Service très sérieux et rapide."
+        },
+        {
+          "name": "Leila M.",
+          "role": "Traduction certifiée",
+          "text": "Traductions parfaites et livrées à temps."
+        },
+        {
+          "name": "Youssef T.",
+          "role": "Démarches administratives",
+          "text": "Ils m’ont simplifié toutes les formalités."
+        }
+      ]
+    },
+
+    "faq": {
+      "kicker": "FAQ",
+      "title": "Questions fréquentes",
+      "sub": "Les réponses aux questions courantes.",
+      "items": [
+        {
+          "q": "Est-ce que vous garantissez le visa ?",
+          "a": "Non, la décision appartient au consulat."
+        },
+        {
+          "q": "Puis-je tout faire à distance ?",
+          "a": "Oui, tout peut se faire en ligne."
+        }
+          ,{
+          "q": "Quels documents sont nécessaires pour une traduction certifiée ?",
+          "a": "Une copie claire du document original est requise."
+        }
+        ,{
+          "q": "Combien de temps prend une demande de visa ?",
+          "a": "Cela dépend du pays et du type de visa."
+        } ,{
+          "q": "Proposez-vous des services d'urgence ?",
+          "a": "Oui, contactez-nous pour les options disponibles."
+        }
+      ]
+    },
+
+    "countries": {
+      "kicker": "Destinations",
+      "title": "Pays desservis",
+      "sub": "Nous vous accompagnons pour plusieurs destinations :",
+      "list": [
+        "France",
+        "Espagne",
+        "Italie",
+        "Belgique",
+        "Allemagne",
+        "Canada"
+      ],
+      "more": "Et autres…"
+    },
+
+    "cta": {
+      "title": "Besoin d’un accompagnement professionnel ?",
+      "sub": "Contactez GRAM SERVICES pour une étude personnalisée.",
+      "whatsapp": "📱 WhatsApp : 06 75 68 88 15"
+    }
+  }
+,
+
+  "about": {
+    "hero": {
+      "title": "À propos de GRAM SERVICES",
+      "subtitle": "Nous facilitons vos démarches administratives, visas et traductions à Casablanca.",
+      "contact": "Contactez-nous",
+      "services": "Nos services"
+    },
+
+    "mission": {
+      "title": "Notre mission",
+      "text": " chez GRAM SERVICES, notre mission est de simplifier vos démarches administratives, demandes de visa et traductions multilingues. Nous nous engageons à fournir un service professionnel, rapide et personnalisé pour vous aider à atteindre vos objectifs sans stress ni complications."
+    },
+
+    "values": {
+      "title": "Nos valeurs",
+      "items": [
+        {
+          "icon": "✔️",
+          "title": "Fiabilité",
+          "desc": "Un suivi précis et professionnel pour chaque dossier."
+        },
+        {
+          "icon": "🌍",
+          "title": "Expertise internationale",
+          "desc": "Maîtrise des procédures consulaires de plusieurs pays."
+        },
+        {
+          "icon": "🤝",
+          "title": "Accompagnement personnalisé",
+          "desc": "Chaque client bénéficie d’un suivi sur mesure."
+        }
+      ]
+    },
+
+    "services": {
+      "title": "Nos services",
+      "list": [
+        "Assistance complète pour demandes de visa",
+        "Traductions certifiées de documents officiels",
+        "Légalisation et démarches administratives",
+        "Suivi personnalisé"
+      ]
+    },
+
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "q": "Quels types de visas traitez-vous ?",
+          "a": "Tourisme, études, affaires et long séjour."
+        },
+        {
+          "q": "Proposez-vous des traductions certifiées ?",
+          "a": "Oui, traductions assermentées acceptées par les administrations."
+        },
+        {
+          "q": "Comment suivre mon dossier ?",
+          "a": "Par WhatsApp ou email avec notifications régulières."
+        }
+      ]
+    },
+
+    "cta": {
+      "title": "Besoin d’un accompagnement professionnel ?",
+      "sub": "Contactez GRAM SERVICES pour une étude personnalisée.",
+      "whatsapp": "📱 WhatsApp : 06 75 68 88 15"
+    }
+  }
+
+,
+  
+  "services": {
+    "hero": {
+      "title": "Nos services",
+      "subtitle": "Un accompagnement complet pour vos démarches administratives, visas et traductions."
+    },
+"countryLink": "choisir le pays",
+    "cards": [
+      {
+        "title": "Assistance Visa",
+        "desc": "Un accompagnement complet pour augmenter vos chances.",
+        "items": [
+          "Analyse de votre situation",
+          "Checklist personnalisée",
+          "Préparation du dossier",
+          "Aide à la prise de rendez-vous"
+        ]
+      },
+      {
+        "title": "Traduction multilingue",
+        "desc": "Traductions certifiées conformes aux exigences officielles.",
+        "items": [
+          "Documents administratifs",
+          "Actes et certificats",
+          "Contrats et attestations",
+          "Traduction assermentée"
+        ]
+      },
+      {
+        "title": "Démarches administratives",
+        "desc": "On s’occupe des formalités pour vous faire gagner du temps.",
+        "items": [
+          "Légalisation et apostille",
+          "Assurance voyage",
+          "Accompagnement personnalisé"
+        ]
+      }
+    ],
+
+    "process": {
+      "kicker": "Notre méthode",
+      "title": "Comment ça se passe",
+      "sub": "Un processus clair et structuré.",
+      "steps": [
+        {
+          "title": "Premier contact",
+          "desc": "Compréhension de votre besoin et orientation."
+        },
+        {
+          "title": "Préparation",
+          "desc": "Constitution et vérification du dossier."
+        },
+        {
+          "title": "Suivi",
+          "desc": "Accompagnement jusqu’à la finalisation."
+        }
+      ]
+    },
+
+    "advantages": {
+      "kicker": "Pourquoi nous choisir",
+      "title": "Nos avantages",
+      "sub": "Ce qui fait la différence chez GRAM SERVICES.",
+      "items": [
+        {
+          "icon": "📋",
+          "title": "Organisation",
+          "desc": "Dossiers clairs et bien structurés."
+        },
+        {
+          "icon": "⏱️",
+          "title": "Gain de temps",
+          "desc": "Moins d’allers-retours et moins d’erreurs."
+        },
+        {
+          "icon": "📞",
+          "title": "Suivi personnalisé",
+          "desc": "Un interlocuteur dédié tout au long du processus."
+        }
+      ]
+    },
+
+    "cta": {
+      "title": "Besoin d’un service fiable ?",
+      "sub": "Contactez GRAM SERVICES pour une étude personnalisée.",
+      "whatsapp": "📱 WhatsApp : 06 75 68 88 15"
+    }
+  }
+,
+  "contact": {
+    "hero": {
+      "title": "Contactez-nous",
+      "subtitle": "Une question ? Un projet ? Notre équipe est à votre écoute."
+    },
+
+    "form": {
+      "kicker": "Formulaire",
+      "title": "Envoyez-nous un message",
+      "titleerrorn": "Veuillez entrer un nom valide (lettres et espaces uniquement).",
+      "titlerrore": "Veuillez entrer une adresse e-mail valide.",
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "send": "Envoyer",
+      "sending": "Envoi en cours...",
+      "success": "Votre message a été envoyé avec succès !"
+    },
+
+    "infos": {
+      "title": "Nos coordonnées",
+      "items": [
+        { "label": "Téléphone", "value": "06 75 68 88 15" },
+        { "label": "WhatsApp", "value": "+212 6 75 68 88 15" },
+        { "label": "Ville", "value": "Casablanca, Maroc" }
+      ]
+    },
+
+    "whatsapp": {
+      "number": "212675688815",
+      "cta": "📱 Nous contacter sur WhatsApp"
+    }
+  }
+,
+
+  "countries": {
+    "kicker": "Destinations",
+    "title": "Pays desservis",
+    "sub": "Nous vous accompagnons pour plusieurs destinations internationales.",
+     "es": "Espagne",
+     "fr": "France",  
+      "it": "Italie",
+      "be": "Belgique",
+      "de": "Allemagne",
+      "ca": "Canada",
+      "nl"  : "Pays-Bas",
+      "pt": "Portugal",
+      "ch": "Suisse",
+      "se"  : "Suède",
+      "gb": "Royaume-Uni",
+      "dk"  : "Danemark",
+      "no": "Norvège",
+      "at"  : "Autriche",
+      "us": "États-Unis", 
+      "cn"  : "Chine",
+       "th": "Thaïlande",
+    "jp": "Japon",
+    "kr": "Corée du Sud",
+    "hu": "Hongrie",
+    "hr": "Croatie",
+    "fi": "Finlande",
+    "ru": "Russie",
+    "pl": "Pologne",
+    "other": "Autres pays"
+  }
+  ,
+  
+  "Accueil": "Accueil",
+  "À propos": "À propos",
+  "Services": "Services",
+  "Pays": "Pays",
+  "Contact": "Contact",
+
+  "Téléphone fixe": "Téléphone fixe",
+  "Téléphone mobile": "Téléphone mobile",
+
+  "© 2026 GRAM SERVICES. Tous droits réservés.": "© 2026 GRAM SERVICES. Tous droits réservés.",
+  "Suivez-nous": "Suivez-nous",
+  "Navigation": "Navigation", 
+  "WhatsApp": "WhatsApp",
+  "Instagram": "Instagram",
+  "Facebook": "Facebook",
+  "Contactez-nous": "contactez-nous"
+
+,
+  
+  "form": {
+    "title": "Formulaire de demande",
+    "sub": "Veuillez remplir ce formulaire afin que nous puissions traiter votre demande.",
+    "service": {
+      "label": "Service demandé",
+      "placeholder": "Choisir le service"
+    },
+    "country": {
+      "label": "Pays concerné",
+      "placeholder": "Choisir le pays"
+    },
+    "otherCountry": {
+      "label": "Autre pays",
+      "placeholder": "Entrez le nom du pays"
+    },
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "cin": "CIN / Passeport",
+    "age": "Âge",
+    "email": "Email",
+    "phone": "Téléphone",
+    "submit": "Envoyer la demande"
+    ,
+  "alert": {
+    "missingFields": "Veuillez remplir tous les champs obligatoires.",
+    "invalidEmail": "Veuillez entrer une adresse e-mail valide.",
+    "success": "Votre demande a été envoyée avec succès !",
+    "error": "Une erreur est survenue lors de l'envoi de votre demande. Veuillez réessayer plus tard.",
+    "firstName": "Veuillez entrer un prénom valide (lettres et espaces uniquement).",
+    "lastName": "Veuillez entrer un nom valide (lettres et espaces uniquement).",
+    "tel": "Veuillez entrer un numéro de téléphone valide (10 chiffres).le numéro doit commencer par 0."
+    
+  }
+  },
+  "services1": {
+    "visa": "Visa",
+    "traduction": "Traduction",
+    "administratif": "Démarches administratives"
+  }
+}
+

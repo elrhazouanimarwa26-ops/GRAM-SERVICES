@@ -1,0 +1,413 @@
+{
+  "home": {
+    "hero": {
+      "title": "GRAM SERVICES",
+      "subtitle": "Your trusted partner for visas, multilingual translation, and administrative procedures in Casablanca.",
+      "highlights": [
+        "Speed and personalized follow-up",
+        "Multilingual expertise",
+        "Complete assistance for all procedures"
+      ],
+      "contact": "Contact Us",
+      "services": "Our Services",
+      "services1": "more"
+    },
+    "why": {
+      "kicker": "Why Us",
+      "title": "Why Choose GRAM SERVICES?",
+      "sub": "Clear, fast, result-oriented support — stress-free.",
+      "note": "We do not guarantee visa approval: the decision is up to the consulate. Our mission is to strengthen your file and ensure rigorous follow-up.",
+      "cards": [
+        {
+          "icon": "🧭",
+          "title": "Clear advice from the start",
+          "desc": "We analyze your situation and provide a precise list of documents to prepare."
+        },
+        {
+          "icon": "🗂️",
+          "title": "Solid & verified file",
+          "desc": "Thorough verification of documents to reduce errors."
+        },
+        {
+          "icon": "🌍",
+          "title": "Certified translation",
+          "desc": "Translations ready for administration and consulates."
+        },
+        {
+          "icon": "📍",
+          "title": "Casablanca office",
+          "desc": "Local service with WhatsApp follow-up."
+        }
+      ]
+    },
+    "services": {
+      "kicker": "Our Services",
+      "title": "Comprehensive Services",
+      "sub": "Everything you need to save time and avoid mistakes.",
+      "cards": [
+        {
+          "title": "Visa Assistance",
+          "desc": "Tourism, studies, business, long stay.",
+          "sub": [
+            "Personalized checklist",
+            "File preparation",
+            "Appointment assistance"
+          ]
+        },
+        {
+          "title": "Multilingual Translation",
+          "desc": "Certified translation of official documents.",
+          "sub": [
+            "Administrative documents",
+            "Contracts and certificates",
+            "Sworn translation"
+          ]
+        },
+        {
+          "title": "Administrative Procedures",
+          "desc": "Legalization, apostille, and insurance and follow-up.",
+          "sub": [
+            "Apostille / legalization",
+            "Travel insurance",
+            "Tailored support"
+          ]
+        }
+      ]
+    },
+    "testimonials": {
+      "kicker": "Testimonials",
+      "title": "What Our Clients Say",
+      "sub": "Quality, clarity, and follow-up.",
+      "cards": [
+        {
+          "name": "Karim B.",
+          "role": "Tourist Visa",
+          "text": "Very serious and fast service."
+        },
+        {
+          "name": "Leila M.",
+          "role": "Certified Translation",
+          "text": "Perfect translations delivered on time."
+        },
+        {
+          "name": "Youssef T.",
+          "role": "Administrative Procedures",
+          "text": "They simplified all my formalities."
+        }
+      ]
+    },
+    "faq": {
+      "kicker": "FAQ",
+      "title": "Frequently Asked Questions",
+      "sub": "Answers to common questions.",
+      "items": [
+        {
+          "q": "Do you guarantee visa approval?",
+          "a": "No, the decision belongs to the consulate."
+        },
+        {
+          "q": "Can everything be done remotely?",
+          "a": "Yes, everything can be done online."
+        }
+      ]
+    },
+    "countries": {
+      "kicker": "Destinations",
+      "title": "Countries We Serve",
+      "sub": "We assist you for several destinations:",
+      "list": [
+        "France",
+        "Spain",
+        "Italy",
+        "Belgium",
+        "Germany",
+        "Canada"
+      ],
+      "more": "And others..."
+    },
+    "cta": {
+      "title": "Need professional support?",
+      "sub": "Contact GRAM SERVICES for a personalized assessment.",
+      "whatsapp": "📱 WhatsApp: 06 75 68 88 15"
+    }
+  },
+
+   "about": {
+    "hero": {
+      "title": "About GRAM SERVICES",
+      "subtitle": "We simplify your administrative procedures, visa applications, and translations in Casablanca.",
+      "contact": "Contact us",
+      "services": "Our services"
+    },
+
+    "mission": {
+      "title": "Our mission",
+      "text": "At GRAM SERVICES, our mission is to simplify your administrative procedures, visa applications, and multilingual translations. We are committed to providing professional, fast, and personalized service to help you achieve your goals without stress or complications."
+    },
+
+    "values": {
+      "title": "Our values",
+      "items": [
+        {
+          "icon": "✔️",
+          "title": "Reliability",
+          "desc": "Accurate and professional follow-up for every application."
+        },
+        {
+          "icon": "🌍",
+          "title": "International expertise",
+          "desc": "Strong knowledge of consular and administrative procedures for multiple countries."
+        },
+        {
+          "icon": "🤝",
+          "title": "Personalized support",
+          "desc": "Each client benefits from tailored guidance and follow-up."
+        }
+      ]
+    },
+
+    "services": {
+      "title": "Our services",
+      "list": [
+        "Full assistance for visa applications",
+        "Certified translations of official documents",
+        "Legalization and administrative procedures",
+        "Personalized follow-up"
+      ]
+    },
+
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "What types of visas do you handle?",
+          "a": "Tourist, study, business, and long-stay visas."
+        },
+        {
+          "q": "Do you provide certified translations?",
+          "a": "Yes, we provide sworn translations accepted by official authorities."
+        },
+        {
+          "q": "How can I track my application?",
+          "a": "Via WhatsApp or email with regular updates."
+        }
+      ]
+    },
+
+    "cta": {
+      "title": "Need professional assistance?",
+      "sub": "Contact GRAM SERVICES for a personalized case review.",
+      "whatsapp": "📱 WhatsApp: +212 6 75 68 88 15"
+    }
+  
+  },
+
+  "services": {
+    "hero": {
+      "title": "Our Services",
+      "subtitle": "Complete support for your administrative procedures, visas, and translations."
+    },
+    "countryLink": "Choose the country",
+    "cards": [
+      {
+        "title": "Visa Assistance",
+        "desc": "Comprehensive support to increase your chances.",
+        "items": [
+          "Analyze your situation",
+          "Personalized checklist",
+          "File preparation",
+          "Appointment assistance"
+        ]
+      },
+      {
+        "title": "Multilingual Translation",
+        "desc": "Certified translations compliant with official requirements.",
+        "items": [
+          "Administrative documents",
+          "Certificates and official acts",
+          "Contracts and attestations",
+          "Sworn translation"
+        ]
+      },
+      {
+        "title": "Administrative Procedures",
+        "desc": "We handle formalities to save you time.",
+        "items": [
+          "Legalization and apostille",
+          "Travel insurance",
+          "Personalized support"
+        ]
+      }
+    ],
+    "process": {
+      "kicker": "Our Method",
+      "title": "How It Works",
+      "sub": "Clear and structured process.",
+      "steps": [
+        {
+          "title": "First Contact",
+          "desc": "Understanding your needs and orientation."
+        },
+        {
+          "title": "Preparation",
+          "desc": "File compilation and verification."
+        },
+        {
+          "title": "Follow-up",
+          "desc": "Support until completion."
+        }
+      ]
+    },
+    "advantages": {
+      "kicker": "Why Choose Us",
+      "title": "Our Advantages",
+      "sub": "What makes the difference at GRAM SERVICES.",
+      "items": [
+        {
+          "icon": "📋",
+          "title": "Organization",
+          "desc": "Clear and well-structured files."
+        },
+        {
+          "icon": "⏱️",
+          "title": "Time-saving",
+          "desc": "Less back-and-forth and fewer mistakes."
+        },
+        {
+          "icon": "📞",
+          "title": "Personalized Follow-up",
+          "desc": "Dedicated contact throughout the process."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Need reliable service?",
+      "sub": "Contact GRAM SERVICES for a personalized assessment.",
+      "whatsapp": "📱 WhatsApp: 06 75 68 88 15"
+    }
+  },
+
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "subtitle": "A question? A project? Our team is here to help."
+    },
+    "form": {
+      "kicker": "Form",
+      "title": "Send Us a Message",
+      "titleerrorn": "Please enter a valid name (letters and spaces only).",
+      "titleerrore": "Please enter a valid email address.",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending...",
+      "success": "Your message has been sent successfully!"
+    },
+    "infos": {
+      "title": "Our Contact Details",
+      "items": [
+        { "label": "Phone", "value": "06 75 68 88 15" },
+        { "label": "WhatsApp", "value": "+212 6 75 68 88 15" },
+        { "label": "City", "value": "Casablanca, Morocco" }
+      ]
+    },
+    "whatsapp": {
+      "number": "212675688815",
+      "cta": "📱 Contact us on WhatsApp"
+    }
+  },
+
+  "countries": {
+    "kicker": "Destinations",
+    "title": "Countries We Serve",
+    "sub": "We assist you for multiple international destinations.",
+    "es": "spanish",
+    "fr": "France",
+    "it": "Italy",
+    "be": "Belgium",
+    "nl": "Netherlands",
+    "ch": "Switzerland",
+    "de": "Germany",
+    "se": "Sweden",
+    "gb": "United Kingdom",
+    "dk": "Denmark",
+    "no": "Norway",
+    "at": "Austria",
+    "pt": "Portugal",
+    "ca": "Canada",
+    "us": "United States",
+    "cn": "China",
+    "th": "Thailand",
+    "jp": "Japan",
+    "kr": "South Korea",
+    "hu": "Hungary",
+    "hr": "Croatia",
+    "fi": "Finland",
+    "ru": "Russia",
+    "pl": "Poland",
+    "other": "Other countries"
+  },
+
+  "Accueil": "Home",
+  "À propos": "About",
+  "Services": "Services",
+  "Pays": "Countries",
+  "Contact": "Contact",
+
+  "Téléphone fixe": "Landline",
+  "Téléphone mobile": "Mobile",
+
+  "© 2026 GRAM SERVICES. Tous droits réservés.": "© 2026 GRAM SERVICES. All rights reserved.",
+  "Suivez-nous": "Follow us",
+  "Navigation": "Navigation",
+  "WhatsApp": "WhatsApp",
+  "Instagram": "Instagram",
+  "Facebook": "Facebook",
+  "Contactez-nous": "contact us"
+
+,
+ 
+  "form": {
+    "title": "Application Form",
+    "sub": "Please fill out this form so we can process your request.",
+    "service": {
+      "label": "Requested Service",
+      "placeholder": "Select a service"
+    },
+    "country": {
+      "label": "Country",
+      "placeholder": "Select a country"
+    },
+    "otherCountry": {
+      "label": "Other country",
+      "placeholder": "Enter country name"
+    },
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "cin": "CIN / Passport",
+    "age": "Age",
+    "email": "Email",
+    "phone": "Phone",
+    "submit": "Submit"
+    ,
+"alert": {
+    "missingFields": "Please fill in all required fields.",
+    "invalidEmail": "Please enter a valid email address.",
+    "success": "Your request has been successfully submitted!",
+    "error": "An error occurred while submitting your request. Please try again later.",
+    "firstName": "Please enter a valid first name (letters and spaces only).",
+    "lastName": "Please enter a valid last name (letters and spaces only).",
+    "tel": "Please enter a valid phone number (10 digits). The number must start with 0."
+
+  }
+  
+},
+  "services1": {
+    "visa": "Visa Assistance",
+    "translation": "Multilingual Translation",
+    "administratif": "Administrative Procedures"
+  
+
+}
+}
